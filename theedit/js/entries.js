@@ -5,7 +5,7 @@
 //             Until a photo has a src, its `sketch` shows: cup, road, flower, pear, mountain, dog or chip.
 // MUSIC       give a song a link, or put an MP3 you own in music/ and use file: "music/name.mp3".
 // STICKER     optional, on any entry: sticker: "pear" (same names as the sketches).
-//
+// fwef
 // Long entries run onto the next page by themselves. Leave a blank line between paragraphs. Delete `sample: true` once the words are yours.
 
 const entries = [
