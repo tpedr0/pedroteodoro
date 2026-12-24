@@ -14,9 +14,9 @@ const entries = [
     date: "2026-12-23",
     title: "What this week looked like",
     sample: true,
-    text: `Start with one ordinary thing from your day, like what you ate, what broke at work or where the dog dragged you.
+    text: `so I've had this thanksgiving card sitting on my desk for the past two months and I never got a chance to mail it to you. 
 
-Two or three sentences is a whole entry. It doesn't have to be a big moment to go here.`,
+I kinda realized that I should probably stop doing things like this as much as it feels weird. I texted you on thanksgiving and I had so much more to say but again, I had to hold myself back. `,
     photos: [{ sketch: "cup", alt: "", caption: "reading spot" }],
     sticker: "chip"
   },
